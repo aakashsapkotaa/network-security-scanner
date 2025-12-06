@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+
+# Virtual Environment (not used but just in case)
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Generated files
+logs/*.log
+reports/output/*.pdf
+reports/output/*.html
+cve_cache/*.json
+cve_cache/*.db
+
+# Keep directory structure
+!logs/.gitkeep
+!reports/output/.gitkeep
+!cve_cache/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*~

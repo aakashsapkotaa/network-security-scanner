@@ -1,0 +1,75 @@
+# Network Security Scanner - Quick Guide
+
+## Installation
+
+```bash
+./setup.sh
+```
+
+## Launch GUI
+
+```bash
+./run
+```
+
+Or:
+```bash
+python3 gui.py
+```
+
+## Using the GUI
+
+1. Enter target IP/hostname (e.g., 192.168.1.1)
+2. Select scan profile (Quick/Normal/Comprehensive)
+3. Check options you want:
+   - Vulnerability Check
+   - OS Detection (needs sudo)
+   - Generate PDF Report
+   - Generate HTML Report
+4. Click "Start Scan"
+5. Watch results in real-time
+6. Click "Open Reports Folder" to view reports
+
+## Scan Profiles
+
+- **Quick**: 20 common ports (fast)
+- **Normal**: Ports 1-1024 (standard)
+- **Comprehensive**: All 65535 ports (slow)
+
+## Custom Ports
+
+Enter in the "Custom Ports" field:
+- Single: `80`
+- Multiple: `80,443,8080`
+- Range: `1-1000`
+
+## Reports
+
+Reports saved in: `reports/output/`
+
+## CLI Mode (Advanced)
+
+```bash
+python3 main.py --target 192.168.1.1 --profile quick
+python3 main.py --target 192.168.1.1 --vuln-check --report pdf html
+```
+
+## Troubleshooting
+
+**GUI doesn't open:**
+```bash
+sudo apt install python3-tk
+```
+
+**Need root for OS detection:**
+```bash
+sudo python3 gui.py
+```
+
+## Important
+
+⚠️ **Only scan networks you own or have permission to test!**
+
+---
+
+**Free & Open Source** - Share with anyone!

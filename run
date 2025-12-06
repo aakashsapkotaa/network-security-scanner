@@ -1,0 +1,4 @@
+#!/bin/bash
+# Launch Network Security Scanner GUI
+
+python3 gui.py
